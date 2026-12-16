@@ -11,7 +11,7 @@
 
 
 
-<title>Nick Anderson</title>
+<title>Nick Anderson — Economics Research</title>
 
 <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
@@ -32,6 +32,27 @@
 <script src="site_libs/navigation-1.1/tabsets.js"></script>
 <link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
 <script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+<!-- nickanderson.us — in_header include (referenced from _site.yml).
+     No-FOUC: apply the saved theme before first paint. Underscore-prefixed so
+     rmarkdown::render_site() does NOT copy it into docs/ (it is read by pandoc
+     at render time only). -->
+
+<!-- Favicon (D4 identity): self-contained inline SVG monogram, no external asset. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23640000'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("ark-theme");
+      if (t === "dark" || t === "light") {
+        document.documentElement.setAttribute("data-theme", t);
+      }
+    } catch (e) { /* ignore; light default applies with no saved choice */ }
+  })();
+</script>
+<meta name="description" content="Nick Anderson's research hosting site — empirical work on public finance and economic history, and the Heterodata ecosystem of interactive data sites.">
 
 <style type="text/css">
   code{white-space: pre-wrap;}
@@ -40,7 +61,8 @@
   div.column{display: inline-block; vertical-align: top; width: 50%;}
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   ul.task-list{list-style: none;}
-    </style>
+      .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
 
 <style type="text/css">code{white-space: pre;}</style>
 <script type="text/javascript">
@@ -58,6 +80,7 @@ if (window.hljs) {
 
 
 
+<link rel="stylesheet" href="styles.css" type="text/css" />
 
 
 
@@ -243,10 +266,19 @@ $(document).ready(function () {
     <div id="navbar" class="navbar-collapse collapse">
       <ul class="nav navbar-nav">
         <li>
-  <a href="index.html">Home &amp; General</a>
+  <a href="index.html">Home</a>
 </li>
 <li>
-  <a href="economichistory.html">Economic History</a>
+  <a href="research.html">Research</a>
+</li>
+<li>
+  <a href="tnse.html">TNSE</a>
+</li>
+<li>
+  <a href="aitools.html">AI Tools</a>
+</li>
+<li>
+  <a href="projects.html">Projects</a>
 </li>
 <li>
   <a href="data.html">Data</a>
@@ -259,7 +291,13 @@ $(document).ready(function () {
 </li>
       </ul>
       <ul class="nav navbar-nav navbar-right">
-        
+        <li>
+  <a href="https://github.com/andenick">
+    <span class="fa fa-github"></span>
+     
+    GitHub
+  </a>
+</li>
       </ul>
     </div><!--/.nav-collapse -->
   </div><!--/.container -->
@@ -274,99 +312,156 @@ $(document).ready(function () {
 </div>
 
 
-<div id="welcome-here-are-some-projects-of-mine" class="section level1">
-<h1><strong>Welcome, here are some projects of mine</strong></h1>
-<p>This site is relatively new. The only pages that are populated as of
-the writing of this message are Economic History and Data. My only
-papers are on the Economic History page.</p>
-<p><a href="https://www.nickanderson.us/economichistory.html">Economic
-History</a></p>
-<p>Here are some other projects of mine:</p>
-<ol style="list-style-type: decimal">
-<li><a
-href="https://drive.google.com/drive/folders/17Ip5x5DqTrQo8c7PagMYfp7mKX2KJDvg?usp=sharing">Economics
-at the New School - 2024.08.26 Draft</a></li>
-</ol>
-<p>This first project is a manuscript of narrative non-fiction focused
-on the development of economic theory and practice in the United States
-and Germany. The manuscript is far from complete, but as it stands is
-121 good pages about the history of economic thought told through the
-lives and times of the economists who founded the New School for Social
-Research in New York City and its Graduate Faculty.</p>
-<ol start="2" style="list-style-type: decimal">
-<li><a href="https://andenick.shinyapps.io/HMDAExplore/">HMDA Explore
-Shiny Application</a></li>
-</ol>
-<p>Note: Please allow the Shiny Application a minute to load up. Once
-the application is launched, it runs quite quickly.</p>
-<p><a
-href="https://drive.google.com/drive/folders/1w_3igaXfA0My0gK4gJpa0jg_d1KSxqff?usp=sharing">HMDA
-Explore Shiny Code</a></p>
-<p>This Shiny application is aimed at making accessible the insights in
-the loan data published as a result of the Home Mortgage Disclosure Act.
-The data is aggregated by Financial Institution and County. The idea is
-that local stakeholders and municipal officials could use real-time
-information about bank lending activities in their localities.</p>
-<p>The data used in the above Shiny application are processed using the
-code at the link below:</p>
-<p><a
-href="https://drive.google.com/drive/folders/1wX-A157XSy2lfMjoSgbpTU8s0PbH9Jyu?usp=sharing">HMDA
-Data Processing Code (with Data)</a></p>
-<p>Fair warning on the HMDA Data Processing - this is not a perfect
-replication package, so you will need to do some adjustment with your
-own filepaths if you run the code. Also, these files are large, so a
-laptop may not have the RAM necessary to run the code to process the
-data.</p>
+<h1 style="text-align: center; font-weight: bold;">
+Welcome, here are some projects of mine
+</h1>
+<div id="economics-at-the-new-school" class="section level3">
+<h3><a href="tnse.html">Economics at The New School</a></h3>
+<p>A three-part institutional and intellectual history of The New
+School’s economics department — who taught there, what they argued, and
+how the department changed American economics. A 121-page draft of Part
+1 is available on request.</p>
+<h2 style="text-align: center; border-bottom: 1px solid; padding-bottom: 0.35rem; opacity: 0.9;">
+My work on this site
+</h2>
+</div>
+<div id="research" class="section level3">
+<h3><a href="research.html">Research</a></h3>
+<p>My empirical work on public finance and economic history — three
+papers, each summarized with its full original treatment and figures on
+the same page.</p>
+</div>
+<div id="ai-tools" class="section level3">
+<h3><a href="aitools.html">AI Tools</a></h3>
+<p>The open-source research tooling I built for AI-assisted empirical
+economics, with links to the GitHub repositories.</p>
+</div>
+<div id="projects-data-about-contact" class="section level3">
+<h3><a href="projects.html">Projects</a> · <a href="data.html">Data</a>
+· <a href="about.html">About</a> · <a
+href="contact.html">Contact</a></h3>
+<p>Code repositories, datasets and sources, who I am, and how to reach
+me.</p>
+<h2 style="text-align: center; border-bottom: 1px solid; padding-bottom: 0.35rem; opacity: 0.9;">
+The Heterodata suite
+</h2>
+<p>The Heterodata suite is built <strong>agent-first</strong>: an
+AI-driven research workflow designs, constructs, and documents every
+site, and every number on them traces to a documented source. The
+interactive demos are self-hosted; I am migrating the server right now,
+so they are all temporarily offline. The <strong>source code for every
+project is on GitHub</strong> and linked below, so the work is always
+viewable.</p>
+<p><strong>Interactive demos</strong></p>
+<ul>
+<li><strong>Foodberg</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/Foodberg">code on GitHub</a>)</em> —
+global food and commodity price explorer.</li>
+<li><strong>HMDA Explore</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/hmda-analysis">code on GitHub</a>)</em>
+— a dashboard over Home Mortgage Disclosure Act data on U.S. mortgage
+lending.</li>
+<li><strong>JJ Muni</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/westchester">code on GitHub</a>)</em>
+— Westchester County sidewalk-coverage web map, tract by tract.</li>
+<li><strong>NYC Visualizer</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/nycvisualizer">code on GitHub</a>)</em>
+— live New York City transit map and sidewalk
+accessibility.</li>
+<li><strong>Gerhard</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/gerhard">code on GitHub</a>)</em> — the
+history and present of American public finance: taxation, spending, and
+debt over time.</li>
+<li><strong>Shaikh Data</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/shaikh-capitalism-data">code on GitHub</a>)</em> —
+replications of Anwar Shaikh’s <em>Capitalism</em> and <em>Measuring the
+Wealth of Nations</em>, with interactive charts, downloads, and full
+provenance.</li>
+<li><strong>Lewis</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/lewis">code on GitHub</a>)</em> —
+international economics: balance-of-payments and cross-border value
+transfers across the world’s economies.</li>
+<li><strong>Leontief</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/leontief">code on GitHub</a>)</em> — U.S.
+input–output accounts; compute and inspect the Leontief inverse across
+sectors.</li>
+<li><strong>Vlad</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/vlad-web">code on GitHub</a>)</em> — the
+official statistics of the Soviet Union and Imperial Russia.</li>
+<li><strong>Myrdal</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/myrdal-web">code on GitHub</a>)</em> —
+population as a cause of economic outcomes: the long-run demographic
+transition.</li>
+<li><strong>Race</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/race-web">code on GitHub</a>)</em> — race,
+stratification, and economic disparities in the United States.</li>
+<li><strong>Gordon</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/gordon-web">code on GitHub</a>)</em> — U.S.
+employment and inflation on BLS, BEA, and Federal Reserve primary
+data.</li>
+<li><strong>Erwin</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/erwin-web">code on GitHub</a>)</em> —
+military spending as an endogenous feature of capitalism.</li>
+<li><strong>FreeNIC</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/FreeNIC">code on GitHub</a>)</em> —
+bank-level U.S. financial-data explorer: failures, FRED series, and
+active institutions; bulk data free.</li>
+<li><strong>Methodex</strong> <em>(demo temporarily offline — <a
+href="https://github.com/andenick/methodex-web">code on GitHub</a>)</em> — a
+public-domain economic-statistics methodology layer.</li>
+</ul>
+<p><strong>Source code (GitHub)</strong> — every project’s code, always
+available: <a href="https://github.com/andenick/gerhard">Gerhard</a> ·
+<a href="https://github.com/andenick/shaikh-capitalism-data">Shaikh
+Data</a> · <a href="https://github.com/andenick/lewis">Lewis</a> · <a
+href="https://github.com/andenick/leontief">Leontief</a> · <a
+href="https://github.com/andenick/vlad-web">Vlad</a> · <a
+href="https://github.com/andenick/myrdal-web">Myrdal</a> · <a
+href="https://github.com/andenick/race-web">Race</a> · <a
+href="https://github.com/andenick/gordon-web">Gordon</a> · <a
+href="https://github.com/andenick/erwin-web">Erwin</a> · <a
+href="https://github.com/andenick/FreeNIC">FreeNIC</a> · <a
+href="https://github.com/andenick/Foodberg">Foodberg</a> · <a
+href="https://github.com/andenick/hmda-analysis">HMDA Explore</a> · <a
+href="https://github.com/andenick/methodex-web">Methodex</a> · <a
+href="https://github.com/andenick/westchester">JJ Muni</a> · <a
+href="https://github.com/andenick/nycvisualizer">NYC Visualizer</a>.</p>
+<p>The hub (heterodata.org) and the data downloads (files.heterodata.org)
+are temporarily offline during the migration.</p>
+<hr />
 <p>Thank you and let me know if you have any questions!</p>
 <p>Nick</p>
-<p>Last compiled: 2025-01-20</p>
-<!-- </div> -->
-<!-- <div class="col-sm-6"> -->
-<!-- </a> -->
-<!-- </div> -->
-<style type="text/css">
-.title {
-  display: none;
-}
-
-.navbar-default {
-    background-color: #640000 !important;
-    
-}
-
-<!-- .navbar-nav { -->
-<!--   color:white !important; -->
-
-<!-- } -->
-
-.navbar .navbar-brand, .navbar .navbar-nav .nav-links  {
-  color: white;
-}
-
-.navbar-default .navbar-nav>li>a {
-    color: white !important;
-    font-weight: 150;
-}
-
-.navbar-nav > .active > a { 
-    background-color: #006400 !important;
-    font-weight: 175;
-}
-
-#getting-started img {
-  margin-right: 10px;
-  margin-left: 5px;
-}
-
-
-</style>
-<div class="row" style="padding-top: 30px;">
-<div class="col-sm-6">
-
-</div>
-</div>
+<hr />
+<p>Last compiled: 2026-08-29</p>
 </div>
 
+<!-- nickanderson.us — after_body include (referenced from _site.yml).
+     Underscore-prefixed so render_site() does not copy it into docs/.
+     Loads the vendored (offline, no-CDN) theme toggle and the 1-pageview
+     usage beacon. toggle.js, ark-track.js and styles.css ARE copied to docs/
+     by render_site() and served. -->
+
+<!-- Usage beacon config.
+     `endpoint` points at our own first-party usage endpoint
+     (https://heterodata.org/__track). GitHub Pages is pure-static (no backend),
+     so cross-origin sendBeacon is used; the endpoint returns a wildcard CORS
+     header + handles the OPTIONS preflight. First-party, no third party, no
+     cookies, DNT-aware. -->
+<script>window.ARK_TRACK = { site: "nickanderson", endpoint: "https://heterodata.org/__track" };</script>
+<script src="ark-track.js" defer></script>
+<script src="toggle.js" defer></script>
+
+<!-- Ecosystem footer / hub CTA on every page (dual-anchor reciprocity, D9).
+     Injected via this shared after_body include so a re-render preserves it. -->
+<footer class="site-footer" role="contentinfo">
+  <span><strong>Heterodata</strong> &mdash; an Arcanum Research project.</span>
+  <span class="site-footer-sep" aria-hidden="true">&middot;</span>
+  <span>Hub: heterodata.org <em>(temporarily offline &mdash; server migration)</em></span>
+  <span class="site-footer-sep" aria-hidden="true">&middot;</span>
+  <span>Author: <a href="https://nickanderson.us">nickanderson.us</a></span>
+  <span class="site-footer-sep" aria-hidden="true">&middot;</span>
+  <span><a href="aitools.html">Research tooling &amp; provenance</a></span>
+</footer>
 
 
 
@@ -402,15 +497,6 @@ $(document).ready(function () {
 <!-- code folding -->
 
 
-<!-- dynamically load mathjax for compatibility with self-contained -->
-<script>
-  (function () {
-    var script = document.createElement("script");
-    script.type = "text/javascript";
-    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
-    document.getElementsByTagName("head")[0].appendChild(script);
-  })();
-</script>
 
 </body>
 </html>
