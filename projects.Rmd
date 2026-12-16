@@ -1,0 +1,135 @@
+---
+title: "Projects"
+pagetitle: "Projects — Nick Anderson"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    collapsed: false
+    number_sections: false
+    toc_depth: 1
+    includes:
+      in_header: ["_head.html", "_meta_projects.html"]
+      after_body: _after_body.html
+---
+
+# Projects
+
+Public code repositories and data tools. Most of the interactive tools below are also gathered at my research hub, heterodata.org *(temporarily offline — server migration)*. For source material on related research, see the [Research](research.html) and [TNSE](tnse.html) pages.
+
+Each project lists its **website** and its **GitHub repository** side by side — the site is the interactive explorer; the repo holds the code and data.
+
+# Heterodata
+
+*Research-Data Hub*
+
+- **Site:** *temporarily offline (server migration)* — the hub linking all of the data sites.
+
+The research-data platform that gathers the interactive data sites — Gerhard, Shaikh Data, Lewis, Vlad, and Leontief — alongside the affiliated standalone sites (freenic.org, foodberg.org, methodex.fyi).
+
+# Gerhard
+
+*U.S. Public Finance*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/gerhard](https://github.com/andenick/gerhard) — code and data.
+
+An interactive treatment of American public finance — federal taxation, spending, deficits, debt, and the Treasury market over time. It is the interactive companion to my written work on [duration and public finance, and tax-revenue cyclicality](research.html).
+
+# Shaikh Data
+
+*National Accounts Replication (ShaikhTonak)*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/measuring-the-wealth-of-nations](https://github.com/andenick/measuring-the-wealth-of-nations) — code and data.
+
+Replication and extension of Anwar Shaikh's *Capitalism* (2016) empirical data and the Shaikh & Tonak *Measuring the Wealth of Nations* (1994) framework — productive labor, net social wage, exploitation rate.
+
+# Lewis
+
+*International Economics and the Balance of Payments*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/lewis](https://github.com/andenick/lewis) — code and data.
+
+An international-economics platform covering the current account, the flow of funds, and how the rest of the world finances the United States — and who profits. It is the interactive companion to my [historical balance-of-payments work](research.html#balance-of-payments-history).
+
+# Vlad
+
+*Soviet and Imperial-Russian Official Statistics*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/vlad-web](https://github.com/andenick/vlad-web) — code and data.
+
+A corpus overview and construction roadmap for the official statistics of the Soviet Union and Imperial Russia — what the sources are, how they fit together, and how the series will be built.
+
+# Leontief
+
+*U.S. Input–Output Explorer*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/leontief](https://github.com/andenick/leontief) — code and data.
+
+An interactive explorer over the U.S. Bureau of Economic Analysis Input-Output accounts. Compute the Leontief inverse across 71 sectors and trace how demand in one industry ripples through the rest of the economy, 1997–2024.
+
+# FreeNIC
+
+*Open Banking Regulatory Data*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/FreeNIC](https://github.com/andenick/FreeNIC) — code and data.
+
+A public Python and R package plus a server providing programmatic access to **1.5 billion rows of US banking regulatory data spanning 1863–2026**. Coverage: 217,210 institutions, 34 Parquet tables, 20 source datasets, 15 query tools. Any researcher (or AI agent) can query the consolidated data directly without writing custom adapters.
+
+# Foodberg
+
+*Historical Food Price Explorer*
+
+- **Site:** *temporarily offline (server migration)* — interactive explorer.
+- **Repo:** [github.com/andenick/Foodberg](https://github.com/andenick/Foodberg) — code and data.
+
+A full-stack web application (React + FastAPI) for exploring historical food commodity prices across FAO, USDA WASDE, BLS, FRED, and World Bank data. 169,000+ records from 5 sources.
+
+# Methodex
+
+*A History of Economic Statistics*
+
+- **Site:** *interactive demo temporarily offline (server migration)* — the code is in the repo below.
+- **Repo:** [github.com/andenick/methodex-web](https://github.com/andenick/methodex-web) — code and data.
+
+The construction-and-revision history of economic statistics — for any series, at any date, see how it was built and which governing manual was in force, with citations back to that manual.
+
+# HMDA Explore
+
+*Home Mortgage Disclosure Act Dashboard*
+
+- **Site (web version):** *temporarily offline (server migration)* — the actively developed web version.
+- **Site (Shiny draft):** [andenick.shinyapps.io/HMDAExplore](https://andenick.shinyapps.io/HMDAExplore/) — the earlier interactive draft; slower to start.
+- **Repo:** [github.com/andenick/hmda-analysis](https://github.com/andenick/hmda-analysis) — processing code and analysis.
+
+An interactive dashboard for exploring **Home Mortgage Disclosure Act data, 2019–2023** — slice U.S. mortgage applications and originations by geography, borrower demographics (HUD CHAS data), and lending institution. Built during my research assistantship at The New School's Schwartz Center for Economic Policy Analysis. Please allow the app a moment to spin up on first load.
+
+# Anwar Shaikh Papers
+
+*Archive at the Levy Economics Institute*
+
+- **Site:** [digitalcommons.bard.edu/as_archive](https://digitalcommons.bard.edu/as_archive/) — public archive.
+
+35 boxes, 77,452 pages, and 532 GB of digital content of Anwar Shaikh's working papers, correspondence, lecture notes, manuscripts, course videos and audio, and digitized VHS and cassette tapes, housed at the Levy Economics Institute of Bard College. I am Lead Archivist. See [TNSE](tnse.html) for context.
+
+# realecon.org
+
+*The dedicated site for Anwar Shaikh's real economics*
+
+- **Site:** [realecon.org](https://realecon.org) — author bibliographies, forum discussions, and resources.
+
+A public website hosting resources for heterodox and classical political economy related to Anwar Shaikh's empirical contributions.
+
+
+# arcanum-workspace
+
+*AI-First Research Workspace*
+
+- **Overview:** [the AI Tools page on this site](aitools.html).
+
+The home of the [AI tools](aitools.html) used across all of my research projects. Skill templates, workspace standards, and supporting infrastructure for AI-assisted empirical research.
