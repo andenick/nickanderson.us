@@ -1,0 +1,279 @@
+# Recorded exemptions (Portable Paths Standard). Each entry is one file and one class.
+# This is the owner's personal site. Public names: the owner's name, personal-site link and school affiliation
+# (author-identity policy for this repository), the research-ecosystem brand and its kit file names, public sibling
+# and dataset sites, the public history-archive project, historical scholars named on history pages, and the
+# public contact address on the about and contact pages.
+
+[[allow]]
+path = "LICENSE"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_after_body.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_about.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_aitools.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_contact.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_data.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_index.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_projects.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_research.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_meta_tnse.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "_site.yml"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "about.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "aitools.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "ark-track.js"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "contact.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "data.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/404.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/about.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/aitools.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/ark-track.js"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/contact.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/data.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/index.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/llms.txt"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/projects.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/research.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/sitemap.xml"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/styles.css"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/tnse.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "index.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "projects.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "research.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site_static/404.html"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site_static/llms.txt"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "site_static/sitemap.xml"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "styles.css"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "tnse.Rmd"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "tools/visual_probe.py"
+class = "private-name"
+reason = "Personal site: owner name and link, school affiliation in page metadata, public ecosystem brand and kit file names, public sibling and dataset sites, public archive project, historical scholars on history pages, public contact address; every flagged line is public."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/site_libs/*"
+class = "private-name"
+pattern = '(?:[C]arson McDonald|[R]obert (?:Beuligmann|Brignull|Penner)|[P]atricia Juarez|[R]obin <mail@|[A]SP\.NET)'
+reason = "Third-party JavaScript libraries: upstream author credits and a browser-compatibility comment that match common first names; unrelated to this project."
+owner = "repository-maintainer"
+review_by = 2027-06-30

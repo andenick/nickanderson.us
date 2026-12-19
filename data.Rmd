@@ -12,7 +12,7 @@ output:
 
 Every economist is responsible for their own data. Here is mine.
 
-I am moving data hosting off Google Drive and onto self-hosted mirrors at **files.heterodata.org**. Each dataset below lists the self-hosted mirror as the primary location, with the existing Google Drive link preserved as a legacy fallback. Datasets under 1 GB are hosted whole; larger ones ship final outputs plus exact instructions for pulling the raw data from the original source. Programmatic access via the Robin API is planned for a future release.
+I am moving data hosting off Google Drive and onto self-hosted mirrors at **files.heterodata.org**. Each dataset below lists the self-hosted mirror as the primary location, with the existing Google Drive link preserved as a legacy fallback. Datasets under 1 GB are hosted whole; larger ones ship final outputs plus exact instructions for pulling the raw data from the original source. Programmatic access via an API is planned for a future release.
 
 ---
 

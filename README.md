@@ -19,3 +19,13 @@ survives:
 ```r
 file.copy("economichistory.html", "docs/economichistory.html", overwrite = TRUE)
 ```
+
+## Setup
+
+Everything below runs from the folder you cloned.
+
+1. Install R and the `rmarkdown` package: `Rscript -e "install.packages('rmarkdown')"`.
+2. Copy `.env.example` to `.env`. This site reads no variables, so nothing needs editing.
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>` for each
+   item and exits 1 if a required one is missing.
+4. Build: `Rscript -e "rmarkdown::render_site()"`, then `python tools/restore_statics.py`.

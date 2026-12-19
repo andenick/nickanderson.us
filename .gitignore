@@ -13,3 +13,6 @@ docs/superpowers/
 *.bak-content
 docs/*.bak-*
 docs/*.bak-content
+
+# Local settings
+.env
